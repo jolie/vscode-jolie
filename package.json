@@ -94,7 +94,7 @@
     "watch": "tsc -b -w"
   },
   "dependencies": {
-    "@vscode/vsce": "3.9.2",
+    "@vscode/vsce": "4.1.1",
     "lookpath": "^1.2.2",
     "semver": "^7.6",
     "vscode-languageclient": "10.1.0"
